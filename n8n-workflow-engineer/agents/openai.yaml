@@ -1,0 +1,4 @@
+interface:
+  display_name: "n8n Workflow Engineer"
+  short_description: "Build and debug n8n workflow JSON safely"
+  default_prompt: "Use $n8n-workflow-engineer to update n8n workflows after reading the repo-local codex memory files plus docs/workflow-library/catalog.md and docs/workflow-library/credential-profiles.md. Prefer internal goldens over official references, default new workflows to the repo's documented default owner profile, preserve trusted existing credential names when editing, and validate policy compliance before handoff."
